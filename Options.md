@@ -77,11 +77,11 @@ The height of the barcode.
 
 ##### Examples:
 ````javascript
-JsBarcode("#barcode", "Wider barcode", {
+JsBarcode("#barcode", "Tall barcode", {
   height: 150
 });
 
-JsBarcode("#barcode", "Smallest width", {
+JsBarcode("#barcode", "Short barcode", {
   height: 25
 });
 ````
