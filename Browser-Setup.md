@@ -12,6 +12,14 @@ Step 2. Include the library.
 </head>
 ````
 
+Or via CDN
+
+````html
+<head>
+	<script src="https://unpkg.com/jsbarcode@latest/dist/JsBarcode.all.min.js"></script>
+</head>
+````
+
 Step 3. Create a canvas or an image.
 ----
 ````html
@@ -24,7 +32,7 @@ Step 3. Create a canvas or an image.
 
 Step 4: Ready to generate.
 ----
-####If you are using vanilla Javascript:
+#### If you are using vanilla Javascript:
 ````javascript
 // By using querySelector
 JsBarcode("#barcode", "Hi!");
@@ -34,7 +42,7 @@ var element = document.getElementById("barcode");
 JsBarcode(element, "Hi!");
 ````
 
-####If you are using jQuery:
+#### If you are using jQuery:
 ````javascript
 $("#barcode").JsBarcode("Hi!");
 ````
